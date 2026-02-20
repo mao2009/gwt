@@ -1,0 +1,65 @@
+# Kiro specs and steering
+.kiro/
+
+# AI-related files
+.ai/
+.cursor/
+.aider*
+.claude*
+aider*
+*.ai.md
+.gemini*
+gemini*
+.opencode/
+AGENTS.md
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+*.app
+bin/
+dist/
+build/
+target/
+out/
+
+# Go
+*.test
+*.prof
+*.a
+coverage.txt
+coverage.html
+
+# Dependencies
+node_modules/
+vendor/
+venv/
+.env
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Test/coverage
+coverage/
+*.test
+__pycache__/
+.pytest_cache/
